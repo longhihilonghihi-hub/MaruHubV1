@@ -13,8 +13,7 @@ Instance.new("UIStroke", Frame).Color = Color3.fromRGB(255, 255, 255)
 
 local Text = Instance.new("TextLabel", Frame)
 Text.Size = UDim2.new(1, 0, 1, 0)
-Text.Text = "Script Đã Ngừng Hoạt Động Tạm Thời
-Do Bản Quyền Của Maru."
+Text.Text = "Script Đã Ngừng Hoạt Động Tạm Thời Do Bản Quyền Của Maru."
 Text.TextColor3 = Color3.fromRGB(255, 255, 255)
 Text.Font = Enum.Font.GothamBold
 Text.TextSize = 16
